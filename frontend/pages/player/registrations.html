@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My registrations · SportsHub</title>
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/main.css">
+  <script src="/js/theme.js"></script>
+  <script type="module" src="/js/pages/player-registrations.js"></script>
+</head>
+<body class="app-page booting">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+      <div class="page-header">
+        <div>
+          <h1>My registrations</h1>
+          <p>Your entries and your teams' entries. You can withdraw before a tournament starts.</p>
+        </div>
+        <div class="page-actions">
+          <a class="btn btn-primary" href="/pages/tournaments.html?status=registration_open" data-icon="plus">Register for a tournament</a>
+        </div>
+      </div>
+
+      <div class="toolbar" id="filters">
+        <select class="select" data-filter="status" aria-label="Status">
+          <option value="">All statuses</option>
+          <option value="pending">Pending</option>
+          <option value="approved">Approved</option>
+          <option value="rejected">Rejected</option>
+          <option value="withdrawn">Withdrawn</option>
+        </select>
+      </div>
+
+      <section class="card">
+        <div id="registrationTable"></div>
+        <div class="pagination hidden" id="pagination"></div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

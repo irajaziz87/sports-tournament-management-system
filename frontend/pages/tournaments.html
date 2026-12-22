@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tournaments · SportsHub</title>
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/main.css">
+  <script src="/js/theme.js"></script>
+  <script type="module" src="/js/pages/tournaments.js"></script>
+</head>
+<body class="app-page booting">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+      <div class="page-header">
+        <div>
+          <h1>Tournaments</h1>
+          <p id="pageSubtitle">Browse every tournament - open, in progress and finished.</p>
+        </div>
+        <div class="page-actions">
+          <button class="btn btn-primary hidden" id="newTournamentBtn" data-icon="plus">New tournament</button>
+        </div>
+      </div>
+
+      <div class="toolbar" id="filters">
+        <div class="input-icon" data-icon="search">
+          <input class="input" type="search" placeholder="Search tournaments…" data-filter="search" aria-label="Search tournaments">
+        </div>
+        <select class="select" data-filter="sport" id="sportFilter" aria-label="Sport"></select>
+        <select class="select" data-filter="status" id="statusFilter" aria-label="Status">
+          <option value="">All statuses</option>
+          <option value="registration_open">Registration open</option>
+          <option value="upcoming">Upcoming</option>
+          <option value="ongoing">Ongoing</option>
+          <option value="completed">Completed</option>
+          <option value="cancelled">Cancelled</option>
+        </select>
+        <select class="select" data-filter="format" aria-label="Format">
+          <option value="">All formats</option>
+          <option value="knockout">Knockout</option>
+          <option value="round_robin">Round Robin</option>
+          <option value="league">League</option>
+          <option value="group_stage">Group Stage</option>
+        </select>
+        <select class="select" id="sortSelect" aria-label="Sort">
+          <option value="-startDate">Newest first</option>
+          <option value="startDate">Oldest first</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </div>
+
+      <div id="tournamentGrid"></div>
+      <div class="pagination card mt-2 hidden" id="pagination"></div>
+    </main>
+  </div>
+</body>
+</html>

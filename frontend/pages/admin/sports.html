@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sports · SportsHub</title>
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/main.css">
+  <script src="/js/theme.js"></script>
+  <script type="module" src="/js/pages/admin-sports.js"></script>
+</head>
+<body class="app-page booting">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+      <div class="page-header">
+        <div>
+          <h1>Sports</h1>
+          <p>Sport catalogue and sport-specific scoring rules.</p>
+        </div>
+        <div class="page-actions">
+          <button class="btn btn-primary" id="addSportBtn" data-icon="plus">Add sport</button>
+        </div>
+      </div>
+
+      <div class="toolbar" id="filters">
+        <div class="input-icon" data-icon="search">
+          <input class="input" type="search" placeholder="Search sports…" data-filter="search" aria-label="Search sports">
+        </div>
+        <select class="select" data-filter="sportType" aria-label="Type">
+          <option value="">All types</option>
+          <option value="individual">Individual</option>
+          <option value="team">Team</option>
+        </select>
+        <select class="select" data-filter="status" aria-label="Status">
+          <option value="">All statuses</option>
+          <option value="active">Active</option>
+          <option value="inactive">Inactive</option>
+        </select>
+      </div>
+
+      <div id="sportGrid"></div>
+      <div class="pagination card mt-2 hidden" id="pagination"></div>
+    </main>
+  </div>
+</body>
+</html>

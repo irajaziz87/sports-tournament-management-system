@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matches · SportsHub</title>
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/main.css">
+  <script src="/js/theme.js"></script>
+  <script type="module" src="/js/pages/matches.js"></script>
+</head>
+<body class="app-page booting">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+      <div class="page-header">
+        <div>
+          <h1 id="pageTitle">Matches &amp; Results</h1>
+          <p id="pageSubtitle">Fixtures and results across all tournaments.</p>
+        </div>
+      </div>
+
+      <div class="toolbar" id="filters">
+        <div class="segmented" id="statusTabs">
+          <button type="button" class="active" data-status="scheduled">Upcoming</button>
+          <button type="button" data-status="completed">Results</button>
+          <button type="button" data-status="">All</button>
+        </div>
+        <select class="select" data-filter="tournament" id="tournamentFilter" aria-label="Tournament"></select>
+        <label class="check hidden" id="mineWrap"><input type="checkbox" data-filter="mine" id="mineToggle"> Only my matches</label>
+      </div>
+
+      <div id="matchList"></div>
+      <div class="pagination card mt-2 hidden" id="pagination"></div>
+    </main>
+  </div>
+</body>
+</html>

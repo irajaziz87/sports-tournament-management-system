@@ -1,0 +1,66 @@
+/**
+ * 6 sports: 3 individual (sets-based) and 3 team sports, one per scoring type.
+ * scoringConfig is EMBEDDED in each sport document.
+ */
+module.exports = [
+  {
+    name: 'Badminton',
+    description: 'Fast racket sport played with a shuttlecock. Best of 3 games, each game to 21 points.',
+    category: 'Racket',
+    sportType: 'individual',
+    scoringType: 'sets',
+    scoringConfig: { setsToWin: 2, pointsPerSet: 21, periodLabel: 'Game', allowDraw: false },
+    teamSize: { min: 1, max: 1 },
+    image: '/assets/images/sports/badminton.svg',
+  },
+  {
+    name: 'Tennis',
+    description: 'Racket sport played on a court. Best of 3 sets, each set to 6 games.',
+    category: 'Racket',
+    sportType: 'individual',
+    scoringType: 'sets',
+    scoringConfig: { setsToWin: 2, pointsPerSet: 6, periodLabel: 'Set', allowDraw: false },
+    teamSize: { min: 1, max: 1 },
+    image: '/assets/images/sports/tennis.svg',
+  },
+  {
+    name: 'Table Tennis',
+    description: 'Indoor racket sport. Best of 5 games, each game to 11 points.',
+    category: 'Racket',
+    sportType: 'individual',
+    scoringType: 'sets',
+    scoringConfig: { setsToWin: 3, pointsPerSet: 11, periodLabel: 'Game', allowDraw: false },
+    teamSize: { min: 1, max: 1 },
+    image: '/assets/images/sports/table-tennis.svg',
+  },
+  {
+    name: 'Football',
+    description: 'Team sport scored by goals. Two halves; a draw is possible in league matches. Minimum squad of 5 (5-a-side).',
+    category: 'Field',
+    sportType: 'team',
+    scoringType: 'goals',
+    scoringConfig: { periods: 2, periodLabel: 'Half', allowDraw: true },
+    teamSize: { min: 5, max: 15 },
+    image: '/assets/images/sports/football.svg',
+  },
+  {
+    name: 'Cricket',
+    description: 'Bat-and-ball team sport. T20 format: 20 overs per innings; the side with more runs wins.',
+    category: 'Bat & Ball',
+    sportType: 'team',
+    scoringType: 'runs',
+    scoringConfig: { maxOvers: 20, allowDraw: true },
+    teamSize: { min: 11, max: 15 },
+    image: '/assets/images/sports/cricket.svg',
+  },
+  {
+    name: 'Basketball',
+    description: 'Court team sport scored by points over four quarters.',
+    category: 'Court',
+    sportType: 'team',
+    scoringType: 'points',
+    scoringConfig: { periods: 4, periodLabel: 'Quarter', allowDraw: false },
+    teamSize: { min: 5, max: 12 },
+    image: '/assets/images/sports/basketball.svg',
+  },
+];

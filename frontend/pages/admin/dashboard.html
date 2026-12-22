@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard · SportsHub</title>
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/main.css">
+  <script src="/js/theme.js"></script>
+  <script type="module" src="/js/pages/admin-dashboard.js"></script>
+</head>
+<body class="app-page booting">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+      <div class="page-header">
+        <div>
+          <h1 id="greeting">Dashboard</h1>
+          <p>Overview of tournaments, registrations and matches.</p>
+        </div>
+        <div class="page-actions">
+          <a class="btn btn-secondary" href="/pages/admin/registrations.html?status=pending">Review registrations</a>
+          <a class="btn btn-primary" href="/pages/tournaments.html?new=1" id="newTournamentBtn">New tournament</a>
+        </div>
+      </div>
+
+      <div id="statTiles" class="grid grid-4"></div>
+
+      <div class="grid grid-2 mt-3">
+        <section class="card">
+          <div class="card-header"><div><h3>Registrations per tournament</h3><p>Approved and pending entries</p></div></div>
+          <div class="card-body" id="registrationsChart"></div>
+        </section>
+        <section class="card">
+          <div class="card-header"><div><h3>Most popular sports</h3><p>Approved registrations by sport</p></div></div>
+          <div class="card-body" id="sportsChart"></div>
+        </section>
+      </div>
+
+      <div class="grid grid-main-side mt-3">
+        <section class="card">
+          <div class="card-header"><h3>Upcoming matches</h3><a class="btn btn-ghost btn-sm" href="/pages/matches.html?status=scheduled">All matches</a></div>
+          <div class="card-body" id="upcomingMatches"></div>
+        </section>
+        <section class="card">
+          <div class="card-header"><h3>Recent activity</h3></div>
+          <div class="card-body-flush" id="activityFeed"></div>
+        </section>
+      </div>
+
+      <section class="card mt-3">
+        <div class="card-header"><h3>Latest registrations</h3><a class="btn btn-ghost btn-sm" href="/pages/admin/registrations.html">Manage</a></div>
+        <div class="card-body-flush" id="recentRegistrations"></div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

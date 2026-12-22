@@ -1,0 +1,11 @@
+node_modules/
+.env
+*.log
+backend/uploads/*
+!backend/uploads/.gitkeep
+.DS_Store
+Thumbs.db
+.vscode/
+
+# database copy with real user data (recreate with: npm run db:export)
+database/export/

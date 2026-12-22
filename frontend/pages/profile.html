@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My profile · SportsHub</title>
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/main.css">
+  <script src="/js/theme.js"></script>
+  <script type="module" src="/js/pages/profile.js"></script>
+</head>
+<body class="app-page booting">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+      <section class="card">
+        <div class="card-body" id="profileHead"></div>
+      </section>
+
+      <div class="grid grid-4 mt-3 hidden" id="playerStats"></div>
+
+      <div class="grid grid-2 mt-3">
+        <section class="card">
+          <div class="card-header"><div><h3>Account details</h3><p>Your name and contact information</p></div></div>
+          <div class="card-body">
+            <form id="detailsForm" class="stack" novalidate>
+              <div class="field">
+                <label for="name" class="required">Full name</label>
+                <input class="input" id="name" name="name" required minlength="2" maxlength="60">
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input class="input" id="email" name="email" disabled>
+                <span class="hint">Email is your login and cannot be changed.</span>
+              </div>
+              <div class="form-grid hidden" id="playerContact">
+                <div class="field"><label for="phone">Phone</label><input class="input" id="phone" name="phone" pattern="[0-9+\- ]{7,15}"></div>
+                <div class="field"><label for="city">City</label><input class="input" id="city" name="city" maxlength="50"></div>
+              </div>
+              <div><button type="submit" class="btn btn-primary" id="saveDetailsBtn">Save changes</button></div>
+            </form>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-header"><div><h3>Change password</h3><p>Stored as a bcrypt hash</p></div></div>
+          <div class="card-body">
+            <form id="passwordForm" class="stack" novalidate>
+              <div class="field">
+                <label for="currentPassword" class="required">Current password</label>
+                <input class="input" type="password" id="currentPassword" name="currentPassword" required autocomplete="current-password">
+              </div>
+              <div class="field">
+                <label for="newPassword" class="required">New password</label>
+                <input class="input" type="password" id="newPassword" name="newPassword" required minlength="6" autocomplete="new-password">
+              </div>
+              <div class="field">
+                <label for="confirmPassword" class="required">Confirm new password</label>
+                <input class="input" type="password" id="confirmPassword" name="confirmPassword" required minlength="6" autocomplete="new-password">
+              </div>
+              <div class="alert alert-danger hidden" id="passwordError"></div>
+              <div><button type="submit" class="btn btn-primary" id="savePasswordBtn">Update password</button></div>
+            </form>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

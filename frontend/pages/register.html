@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create account · SportsHub</title>
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/main.css">
+  <script src="/js/theme.js"></script>
+  <script type="module" src="/js/pages/register.js"></script>
+</head>
+<body>
+  <div class="auth-page">
+    <section class="auth-visual">
+      <a class="brand" href="/index.html"><img src="/assets/images/favicon.svg" alt=""> SportsHub</a>
+      <div>
+        <h2>Join as a player or follow as a viewer.</h2>
+        <p>Players register for tournaments and track their stats. Viewers follow fixtures, results and rankings.</p>
+      </div>
+      <p class="small">Your password is stored as a bcrypt hash - never as plain text.</p>
+    </section>
+
+    <section class="auth-form-wrap">
+      <div class="auth-card">
+        <h1>Create your account</h1>
+        <p>It takes less than a minute.</p>
+
+        <form id="registerForm" class="stack" novalidate>
+          <div class="field">
+            <span class="small bold muted">I want to join as</span>
+            <div class="segmented" role="radiogroup" aria-label="Account type">
+              <button type="button" class="active" data-role="player" role="radio" aria-checked="true">Player</button>
+              <button type="button" data-role="viewer" role="radio" aria-checked="false">Viewer</button>
+            </div>
+            <input type="hidden" name="role" id="role" value="player">
+          </div>
+
+          <div class="form-grid">
+            <div class="field span-2">
+              <label for="name" class="required">Full name</label>
+              <input class="input" id="name" name="name" required minlength="2" maxlength="60" autocomplete="name">
+            </div>
+            <div class="field span-2">
+              <label for="email" class="required">Email</label>
+              <input class="input" type="email" id="email" name="email" required autocomplete="email">
+            </div>
+            <div class="field span-2">
+              <label for="password" class="required">Password</label>
+              <input class="input" type="password" id="password" name="password" required minlength="6" autocomplete="new-password">
+              <span class="hint">At least 6 characters.</span>
+            </div>
+          </div>
+
+          <div class="form-grid" id="playerFields">
+            <div class="field span-2">
+              <label for="sport" class="required">Primary sport</label>
+              <select class="select" id="sport" name="sport" required></select>
+              <span class="hint hidden" id="sportHint"></span>
+            </div>
+            <div class="field">
+              <label for="age" class="required">Age</label>
+              <input class="input" type="number" id="age" name="age" min="8" max="70" required>
+            </div>
+            <div class="field">
+              <label for="gender" class="required">Gender</label>
+              <select class="select" id="gender" name="gender" required></select>
+            </div>
+            <div class="field">
+              <label for="city" class="required">City</label>
+              <input class="input" id="city" name="city" maxlength="50" required>
+            </div>
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input class="input" id="phone" name="phone" placeholder="0300-1234567" pattern="[0-9+\- ]{7,15}">
+            </div>
+          </div>
+
+          <div class="alert alert-danger hidden" id="registerError"></div>
+          <button type="submit" class="btn btn-primary btn-lg btn-block" id="registerBtn">Create account</button>
+        </form>
+
+        <p class="auth-switch">Already have an account? <a href="/pages/login.html">Log in</a></p>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

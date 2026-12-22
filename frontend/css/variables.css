@@ -1,0 +1,127 @@
+/* =====================================================================
+   Design tokens - every colour, size and shadow used by the app.
+   Light theme by default; [data-theme="dark"] on <html> switches theme.
+   ===================================================================== */
+:root {
+  color-scheme: light;
+
+  /* Surfaces */
+  --bg: #f4f6fa;
+  --surface: #ffffff;
+  --surface-2: #f8fafc;
+  --surface-hover: #f1f5f9;
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+
+  /* Text */
+  --text: #0f172a;
+  --text-2: #475569;
+  --text-3: #64748b;
+  --text-inverse: #ffffff;
+
+  /* Brand */
+  --primary: #1b64be;
+  --primary-hover: #17549f;
+  --primary-soft: #e6f0fc;
+  --primary-text: #1757ac;
+  --accent: #f2a600;
+
+  /* Status (always shown with a label, never colour alone) */
+  --success: #15803d;
+  --success-soft: #dcfce7;
+  --warning: #a16207;
+  --warning-soft: #fef3c7;
+  --danger: #c0262d;
+  --danger-soft: #fde2e2;
+  --info: #1d4ed8;
+  --info-soft: #dbeafe;
+  --neutral: #475569;
+  --neutral-soft: #e2e8f0;
+  --violet: #5b3fd1;
+  --violet-soft: #ede9fe;
+
+  /* Charts (validated categorical slots) */
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --chart-grid: #e7e7e7;
+  --chart-axis: #c2c2c2;
+
+  /* Sidebar */
+  --sidebar-bg: #0f172a;
+  --sidebar-text: #cbd5e1;
+  --sidebar-muted: #64748b;
+  --sidebar-hover: #1e293b;
+  --sidebar-active: #1b64be;
+
+  /* Shape */
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow: 0 1px 3px rgba(15, 23, 42, 0.08), 0 4px 12px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 20px 50px rgba(15, 23, 42, 0.18);
+
+  /* Layout */
+  --sidebar-width: 248px;
+  --topbar-height: 64px;
+  --content-max: 1280px;
+
+  /* Type */
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", Consolas, monospace;
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.8125rem;
+  --fs-base: 0.9375rem;
+  --fs-md: 1.0625rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: 1.625rem;
+  --fs-2xl: 2.25rem;
+
+  --transition: 150ms ease;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #0b0f17;
+  --surface: #151b26;
+  --surface-2: #1a2130;
+  --surface-hover: #1f2838;
+  --border: #263042;
+  --border-strong: #354156;
+
+  --text: #e8edf5;
+  --text-2: #a9b4c6;
+  --text-3: #8a96aa;
+
+  --primary: #338ced;
+  --primary-hover: #519ced;
+  --primary-soft: #16263d;
+  --primary-text: #84b9f3;
+
+  --success: #53c556;
+  --success-soft: #14291a;
+  --warning: #f2b630;
+  --warning-soft: #2e2410;
+  --danger: #f07475;
+  --danger-soft: #331617;
+  --info: #84b9f3;
+  --info-soft: #16263d;
+  --neutral: #a9b4c6;
+  --neutral-soft: #263042;
+  --violet: #b3a6f4;
+  --violet-soft: #221d3d;
+
+  --series-1: #338ced;
+  --series-2: #e76624;
+  --chart-grid: #303030;
+  --chart-axis: #474747;
+
+  --sidebar-bg: #0b0f17;
+  --sidebar-hover: #151b26;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.6);
+}

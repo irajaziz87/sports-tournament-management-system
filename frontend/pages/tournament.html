@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tournament · SportsHub</title>
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/main.css">
+  <script src="/js/theme.js"></script>
+  <script type="module" src="/js/pages/tournament.js"></script>
+</head>
+<body class="app-page booting">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+      <a class="btn btn-ghost btn-sm mt-0" href="/pages/tournaments.html" data-icon="arrowLeft">All tournaments</a>
+
+      <div id="tournamentRoot" class="mt-2"></div>
+
+      <div id="tournamentBody" class="hidden">
+        <div id="championBox"></div>
+        <div id="myRegistrationBox"></div>
+
+        <div id="tabsRoot">
+          <div class="tabs" role="tablist">
+            <button class="tab active" data-tab="overview" role="tab">Overview</button>
+            <button class="tab" data-tab="participants" role="tab">Participants</button>
+            <button class="tab" data-tab="fixtures" role="tab">Fixtures &amp; results</button>
+            <button class="tab" data-tab="table" role="tab" id="tableTab">Standings</button>
+            <button class="tab hidden" data-tab="registrations" role="tab" id="registrationsTab">Registrations</button>
+          </div>
+
+          <section data-panel="overview">
+            <div class="grid grid-main-side">
+              <div class="card">
+                <div class="card-header"><h3>About this tournament</h3></div>
+                <div class="card-body stack">
+                  <p id="description"></p>
+                  <dl class="kv" id="detailsList"></dl>
+                </div>
+              </div>
+              <div class="stack">
+                <div class="card">
+                  <div class="card-header"><h3>Capacity</h3></div>
+                  <div class="card-body stack-sm" id="capacityBox"></div>
+                </div>
+                <div class="card">
+                  <div class="card-header"><h3>Rules</h3></div>
+                  <div class="card-body"><dl class="kv" id="rulesList"></dl></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section data-panel="participants" class="hidden">
+            <div class="card"><div class="card-body" id="participantsPanel"></div></div>
+          </section>
+
+          <section data-panel="fixtures" class="hidden">
+            <div id="fixturesPanel"></div>
+          </section>
+
+          <section data-panel="table" class="hidden">
+            <div class="card"><div class="card-body" id="tablePanel"></div></div>
+          </section>
+
+          <section data-panel="registrations" class="hidden">
+            <div class="toolbar">
+              <div class="segmented" id="regStatusFilter">
+                <button type="button" class="active" data-status="">All</button>
+                <button type="button" data-status="pending">Pending</button>
+                <button type="button" data-status="approved">Approved</button>
+                <button type="button" data-status="rejected">Rejected</button>
+              </div>
+            </div>
+            <div class="card" id="registrationsPanel"></div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reports · SportsHub</title>
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/main.css">
+  <script src="/js/theme.js"></script>
+  <script type="module" src="/js/pages/admin-reports.js"></script>
+</head>
+<body class="app-page booting">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+      <div class="page-header">
+        <div>
+          <h1>Reports</h1>
+          <p>Preview any report, then export it as CSV for Excel.</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cards" id="reportCards"></div>
+
+      <section class="card mt-3">
+        <div class="card-header">
+          <div><h3 id="reportTitle">Report preview</h3><p id="reportDesc">Choose a report above.</p></div>
+          <div class="row">
+            <select class="select" id="tournamentFilter" aria-label="Tournament"></select>
+            <button class="btn btn-primary" id="exportBtn" data-icon="download" disabled>Export CSV</button>
+          </div>
+        </div>
+        <div id="reportTable"></div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

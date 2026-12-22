@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registrations · SportsHub</title>
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/main.css">
+  <script src="/js/theme.js"></script>
+  <script type="module" src="/js/pages/admin-registrations.js"></script>
+</head>
+<body class="app-page booting">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+      <div class="page-header">
+        <div>
+          <h1>Registrations</h1>
+          <p>Approve or reject entries. Capacity and deadlines are checked inside a transaction.</p>
+        </div>
+      </div>
+
+      <div class="toolbar" id="filters">
+        <select class="select" data-filter="status" id="statusFilter" aria-label="Status">
+          <option value="">All statuses</option>
+          <option value="pending">Pending</option>
+          <option value="approved">Approved</option>
+          <option value="rejected">Rejected</option>
+          <option value="withdrawn">Withdrawn</option>
+        </select>
+        <select class="select" data-filter="tournament" id="tournamentFilter" aria-label="Tournament"></select>
+      </div>
+
+      <section class="card">
+        <div id="registrationTable"></div>
+        <div class="pagination hidden" id="pagination"></div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

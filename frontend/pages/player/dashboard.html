@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard · SportsHub</title>
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/main.css">
+  <script src="/js/theme.js"></script>
+  <script type="module" src="/js/pages/player-dashboard.js"></script>
+</head>
+<body class="app-page booting">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+      <div class="page-header">
+        <div>
+          <h1 id="greeting">Dashboard</h1>
+          <p id="subtitle">Your matches, registrations and performance.</p>
+        </div>
+        <div class="page-actions">
+          <a class="btn btn-primary" href="/pages/tournaments.html?status=registration_open" data-icon="trophy">Find a tournament</a>
+        </div>
+      </div>
+
+      <div class="grid grid-4" id="statTiles"></div>
+
+      <div class="grid grid-main-side mt-3">
+        <div class="stack">
+          <section class="card">
+            <div class="card-header"><h3>My upcoming matches</h3><a class="btn btn-ghost btn-sm" href="/pages/matches.html?mine=true">All my matches</a></div>
+            <div class="card-body" id="upcomingMatches"></div>
+          </section>
+          <section class="card">
+            <div class="card-header"><h3>My latest results</h3><a class="btn btn-ghost btn-sm" href="/pages/matches.html?mine=true&amp;status=completed">All results</a></div>
+            <div class="card-body" id="recentResults"></div>
+          </section>
+        </div>
+        <div class="stack">
+          <section class="card">
+            <div class="card-header"><h3>My registrations</h3><a class="btn btn-ghost btn-sm" href="/pages/player/registrations.html">Manage</a></div>
+            <div class="card-body-flush" id="myRegistrations"></div>
+          </section>
+          <section class="card">
+            <div class="card-header"><h3>Open for registration</h3></div>
+            <div class="card-body-flush" id="openTournaments"></div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

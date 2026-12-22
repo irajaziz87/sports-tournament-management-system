@@ -1,0 +1,221 @@
+/* =====================================================================
+   Page-specific styles
+   ===================================================================== */
+
+/* ---------- Landing hero ---------- */
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 88px max(24px, calc((100vw - var(--content-max)) / 2)) 96px;
+  color: #fff;
+  background: linear-gradient(135deg, #0e3d7e 0%, #1b64be 55%, #00a888 100%);
+}
+.hero::before, .hero::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  border: 70px solid rgba(255, 255, 255, 0.06);
+}
+.hero::before { width: 520px; height: 520px; right: -140px; top: -180px; }
+.hero::after { width: 300px; height: 300px; right: 260px; bottom: -200px; }
+.hero-inner { position: relative; z-index: 1; max-width: 640px; }
+.hero-eyebrow {
+  display: inline-flex;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.14);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+.hero h1 { margin-top: 18px; color: #fff; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.1; }
+.hero p { margin-top: 16px; font-size: var(--fs-md); color: rgba(255, 255, 255, 0.85); }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.hero .btn-secondary { background: rgba(255, 255, 255, 0.12); border-color: rgba(255, 255, 255, 0.35); color: #fff; }
+.hero .btn-secondary:hover { background: rgba(255, 255, 255, 0.2); }
+.hero .btn-primary { background: #fff; color: #0e3d7e; }
+.hero .btn-primary:hover { background: #e6f0fc; }
+
+.hero-stats { position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 40px; margin-top: 56px; }
+.hero-stat-value { font-size: var(--fs-2xl); font-weight: 700; }
+.hero-stat-label { color: rgba(255, 255, 255, 0.75); font-size: var(--fs-sm); }
+
+.feature { padding: 22px; }
+.feature .stat-icon { margin-bottom: 14px; }
+.feature h3 { margin-bottom: 6px; }
+.feature p { color: var(--text-3); font-size: var(--fs-sm); }
+
+/* ---------- Sport cards ---------- */
+.sport-card { overflow: hidden; display: flex; flex-direction: column; }
+.sport-card img { width: 100%; aspect-ratio: 5 / 3; object-fit: cover; }
+.sport-card-body { padding: 16px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.sport-card-body p { font-size: var(--fs-sm); color: var(--text-3); }
+.sport-card-footer { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 12px 16px; border-top: 1px solid var(--border); }
+
+/* ---------- Tournament cards ---------- */
+.t-card { overflow: hidden; display: flex; flex-direction: column; transition: box-shadow var(--transition), transform var(--transition); }
+.t-card:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
+.t-card-banner { position: relative; height: 110px; background: var(--surface-2); }
+.t-card-banner img { width: 100%; height: 100%; object-fit: cover; }
+.t-card-banner .badge { position: absolute; top: 12px; left: 12px; }
+.t-card-body { padding: 16px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.t-card-title { font-size: var(--fs-md); font-weight: 650; color: var(--text); }
+.t-card-title:hover { color: var(--primary-text); text-decoration: none; }
+.t-card-meta { display: grid; gap: 6px; font-size: var(--fs-sm); color: var(--text-2); }
+.t-card-meta span { display: flex; align-items: center; gap: 8px; }
+.t-card-meta svg { width: 15px; height: 15px; color: var(--text-3); }
+.t-card-footer { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 12px 16px; border-top: 1px solid var(--border); }
+.capacity { flex: 1; display: flex; flex-direction: column; gap: 4px; font-size: var(--fs-xs); color: var(--text-3); }
+
+/* ---------- Tournament details ---------- */
+.t-hero {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  min-height: 200px;
+  display: flex;
+  align-items: flex-end;
+  margin-bottom: 20px;
+  background: var(--sidebar-bg);
+}
+.t-hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.t-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(10, 15, 25, 0.85) 0%, rgba(10, 15, 25, 0.1) 70%); }
+.t-hero-content { position: relative; z-index: 1; width: 100%; padding: 24px; color: #fff; display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.t-hero h1 { color: #fff; }
+.t-hero-meta { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 8px; font-size: var(--fs-sm); color: rgba(255, 255, 255, 0.85); }
+.t-hero-meta span { display: inline-flex; align-items: center; gap: 6px; }
+.t-hero-meta svg { width: 15px; height: 15px; }
+.t-hero .badge { background: rgba(255, 255, 255, 0.16); color: #fff; }
+
+.champion {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 20px;
+  border-radius: var(--radius-lg);
+  background: var(--warning-soft);
+  color: var(--warning);
+  margin-bottom: 20px;
+}
+.champion svg { width: 28px; height: 28px; }
+.champion strong { color: var(--text); font-size: var(--fs-md); }
+
+/* ---------- Fixtures ---------- */
+.round-title { font-size: var(--fs-sm); font-weight: 700; color: var(--text-2); text-transform: uppercase; letter-spacing: 0.04em; margin: 22px 0 10px; }
+.round-title:first-child { margin-top: 0; }
+.fixture {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  margin-bottom: 8px;
+}
+.fixture .side { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.fixture .side.right { flex-direction: row-reverse; text-align: right; }
+.fixture .side.winner .entity-name { color: var(--success); }
+.fixture .side.tbd .entity-name { color: var(--text-3); font-style: italic; }
+.fixture-score { min-width: 86px; text-align: center; }
+.fixture-score .score { font-size: var(--fs-lg); font-weight: 700; font-variant-numeric: tabular-nums; }
+.fixture-score .vs { font-size: var(--fs-sm); color: var(--text-3); font-weight: 600; }
+.fixture-score .detail { font-size: var(--fs-xs); color: var(--text-3); }
+.fixture-meta { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; font-size: var(--fs-xs); color: var(--text-3); min-width: 150px; }
+.fixture-meta .actions { display: flex; gap: 4px; }
+.fixture-tournament { font-size: var(--fs-xs); color: var(--text-3); margin-bottom: 4px; grid-column: 1 / -1; }
+
+/* ---------- Knockout bracket ---------- */
+.bracket { display: flex; gap: 36px; overflow-x: auto; padding-bottom: 8px; }
+.bracket-round { display: flex; flex-direction: column; min-width: 220px; }
+.bracket-round h4 { font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-3); margin-bottom: 12px; text-align: center; }
+.bracket-matches { display: flex; flex-direction: column; justify-content: space-around; flex: 1; gap: 16px; }
+.bracket-match { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); overflow: hidden; box-shadow: var(--shadow-sm); }
+.bracket-slot { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; font-size: var(--fs-sm); }
+.bracket-slot + .bracket-slot { border-top: 1px solid var(--border); }
+.bracket-slot.winner { background: var(--success-soft); font-weight: 600; }
+.bracket-slot.tbd { color: var(--text-3); font-style: italic; }
+.bracket-slot .score { font-weight: 700; font-variant-numeric: tabular-nums; }
+
+/* ---------- Standings ---------- */
+.pos { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 6px; font-size: var(--fs-xs); font-weight: 700; background: var(--surface-hover); color: var(--text-2); }
+.pos.top { background: var(--primary); color: #fff; }
+
+/* ---------- Rankings ---------- */
+.podium { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: end; margin-bottom: 20px; }
+.podium-place { text-align: center; padding: 20px 16px; }
+.podium-place .avatar { margin: 0 auto 10px; }
+.podium-place.first { padding-top: 28px; border-color: var(--accent); }
+.podium-rank { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; font-weight: 700; font-size: var(--fs-sm); background: var(--surface-hover); margin-bottom: 8px; }
+.podium-place.first .podium-rank { background: var(--accent); color: #0b0b0b; }
+.podium-value { font-size: var(--fs-lg); font-weight: 700; margin-top: 6px; }
+
+/* ---------- Profile ---------- */
+.profile-head { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+.profile-head h2 { font-size: var(--fs-xl); }
+.photo-upload { position: relative; }
+.photo-upload label {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  cursor: pointer;
+  border: 2px solid var(--surface);
+}
+.photo-upload label svg { width: 15px; height: 15px; }
+
+/* ---------- Notifications ---------- */
+.notif { display: flex; gap: 14px; padding: 16px 20px; border-bottom: 1px solid var(--border); }
+.notif:last-child { border-bottom: 0; }
+.notif.unread { background: var(--primary-soft); }
+.notif-icon { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--surface-hover); color: var(--text-2); flex-shrink: 0; }
+.notif-icon svg { width: 17px; height: 17px; }
+.notif-body { flex: 1; min-width: 0; }
+.notif-title { font-weight: 600; }
+.notif-msg { font-size: var(--fs-sm); color: var(--text-2); }
+.notif-time { font-size: var(--fs-xs); color: var(--text-3); margin-top: 4px; }
+
+/* ---------- Activity feed ---------- */
+.activity { display: flex; gap: 12px; padding: 12px 20px; border-bottom: 1px solid var(--border); font-size: var(--fs-sm); }
+.activity:last-child { border-bottom: 0; }
+.activity-dot { width: 8px; height: 8px; margin-top: 7px; border-radius: 50%; background: var(--primary); flex-shrink: 0; }
+.activity time { display: block; font-size: var(--fs-xs); color: var(--text-3); }
+
+/* ---------- Team members picker ---------- */
+.member-row { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1.2fr) 90px auto; gap: 8px; align-items: center; margin-bottom: 8px; }
+.member-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px 3px 3px; border-radius: var(--radius-pill); background: var(--surface-hover); font-size: var(--fs-xs); }
+.chip .avatar { width: 22px; height: 22px; }
+
+/* ---------- Result form ---------- */
+.score-grid { display: grid; grid-template-columns: 90px repeat(2, minmax(0, 1fr)); gap: 8px; align-items: center; }
+.score-grid .head { font-size: var(--fs-xs); font-weight: 600; color: var(--text-3); text-transform: uppercase; }
+.score-grid .label { font-size: var(--fs-sm); color: var(--text-2); }
+
+/* ---------- Reports ---------- */
+.report-card { padding: 18px; display: flex; flex-direction: column; gap: 10px; }
+.report-card p { font-size: var(--fs-sm); color: var(--text-3); flex: 1; }
+.report-card.active { border-color: var(--primary); box-shadow: 0 0 0 3px var(--primary-soft); }
+
+@media (max-width: 700px) {
+  .fixture { grid-template-columns: 1fr auto 1fr; }
+  .fixture-meta { grid-column: 1 / -1; align-items: flex-start; flex-direction: row; justify-content: space-between; min-width: 0; }
+  .podium { grid-template-columns: 1fr; }
+  .form-grid { grid-template-columns: 1fr; }
+  .form-grid .span-2 { grid-column: auto; }
+  .member-row { grid-template-columns: 1fr 1fr; }
+}
+
+/* Report cards are <button>s - reset native button look */
+button.report-card { width: 100%; font: inherit; color: inherit; text-align: left; cursor: pointer; transition: border-color var(--transition), box-shadow var(--transition); }
+button.report-card:hover { border-color: var(--border-strong); box-shadow: var(--shadow); }
+
+/* Admin actions inside the tournament banner */
+.t-hero .page-actions { align-items: center; }
+.t-hero .page-actions .select { width: auto; height: 38px; }

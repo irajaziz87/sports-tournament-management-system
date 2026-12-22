@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SportsHub · Sports Tournament Management System</title>
+  <meta name="description" content="Organise tournaments, generate fixtures, record results and follow live standings and rankings.">
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/main.css">
+  <script src="/js/theme.js"></script>
+  <script type="module" src="/js/pages/home.js"></script>
+</head>
+<body>
+  <header class="public-nav">
+    <a class="brand" href="/index.html"><img src="/assets/images/favicon.svg" alt=""> SportsHub</a>
+    <nav id="publicNav" aria-label="Main">
+      <a class="btn btn-ghost" href="#tournaments">Tournaments</a>
+      <a class="btn btn-ghost" href="#sports">Sports</a>
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode"></button>
+      <span id="navAuth"></span>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="hero-eyebrow">Sports Tournament Management System</span>
+      <h1>Organise tournaments. Track every match. Crown the champions.</h1>
+      <p>Register players and teams, generate fixtures automatically, record sport-specific results and watch standings and rankings update live.</p>
+      <div class="hero-actions" id="heroActions">
+        <a class="btn btn-primary btn-lg" href="/pages/register.html">Get started</a>
+        <a class="btn btn-secondary btn-lg" href="/pages/login.html">Log in</a>
+      </div>
+    </div>
+    <div class="hero-stats" id="heroStats"></div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <div>
+        <h2>Everything a tournament needs</h2>
+        <p>Built on MongoDB: transactions, aggregation pipelines and indexes do the heavy lifting.</p>
+      </div>
+    </div>
+    <div class="grid grid-4" id="features"></div>
+  </section>
+
+  <section class="section section-alt" id="tournaments">
+    <div class="section-head">
+      <div>
+        <h2>Tournaments</h2>
+        <p>Open for registration, in progress and recently finished.</p>
+      </div>
+      <a class="btn btn-secondary" href="/pages/tournaments.html">See all</a>
+    </div>
+    <div id="tournamentList"></div>
+  </section>
+
+  <section class="section" id="sports">
+    <div class="section-head">
+      <div>
+        <h2>Sports</h2>
+        <p>Each sport has its own scoring rules - sets, goals, runs or points.</p>
+      </div>
+    </div>
+    <div id="sportList"></div>
+  </section>
+
+  <footer class="site-footer">
+    <span>© <span id="year"></span> SportsHub · ADBMS semester project</span>
+    <span>MongoDB · Express · Node.js · HTML/CSS/JavaScript</span>
+  </footer>
+</body>
+</html>

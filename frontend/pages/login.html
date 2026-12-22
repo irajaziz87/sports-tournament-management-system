@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log in · SportsHub</title>
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/main.css">
+  <script src="/js/theme.js"></script>
+  <script type="module" src="/js/pages/login.js"></script>
+</head>
+<body>
+  <div class="auth-page">
+    <section class="auth-visual">
+      <a class="brand" href="/index.html"><img src="/assets/images/favicon.svg" alt=""> SportsHub</a>
+      <div>
+        <h2>Run every tournament from one place.</h2>
+        <p>Fixtures, results, standings and rankings - stored in MongoDB and updated in real time.</p>
+        <ul class="auth-points" id="authPoints"></ul>
+      </div>
+      <p class="small">Advanced Database Management Systems · Semester project</p>
+    </section>
+
+    <section class="auth-form-wrap">
+      <div class="auth-card">
+        <h1>Welcome back</h1>
+        <p>Log in to manage tournaments, follow matches and view rankings.</p>
+
+        <div class="alert hidden mt-0" id="loginNotice"></div>
+
+        <form id="loginForm" class="stack" novalidate>
+          <div class="field">
+            <label for="email" class="required">Email</label>
+            <input class="input" type="email" id="email" name="email" autocomplete="email" required placeholder="you@example.com">
+          </div>
+          <div class="field">
+            <label for="password" class="required">Password</label>
+            <input class="input" type="password" id="password" name="password" autocomplete="current-password" required minlength="6" placeholder="Your password">
+          </div>
+          <div class="alert alert-danger hidden" id="loginError"></div>
+          <button type="submit" class="btn btn-primary btn-lg btn-block" id="loginBtn">Log in</button>
+        </form>
+
+        <p class="auth-switch">New here? <a href="/pages/register.html">Create an account</a></p>
+
+        <div class="demo-accounts">
+          <strong>Demo accounts</strong> <span class="muted">(from <code>npm run seed</code>) - click to fill:</span>
+          <div class="stack-sm mt-1">
+            <button type="button" data-demo="admin@sports.com" data-pass="Admin@123">Admin · admin@sports.com / Admin@123</button>
+            <button type="button" data-demo="ali.khan@sports.com" data-pass="Player@123">Player · ali.khan@sports.com / Player@123</button>
+            <button type="button" data-demo="viewer@sports.com" data-pass="Viewer@123">Viewer · viewer@sports.com / Viewer@123</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
